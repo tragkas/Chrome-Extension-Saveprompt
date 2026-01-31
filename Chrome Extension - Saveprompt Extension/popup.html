@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>SavePrompt</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<div class="container">
+  <h1>SavePrompt</h1>
+
+  <div class="add-section">
+    <textarea id="promptInput" placeholder="Type your prompt here..." rows="4"></textarea>
+    <div class="row">
+      <input id="promptTitle" placeholder="Optional title" />
+      <button id="saveBtn">Save</button>
+    </div>
+  </div>
+
+  <div class="search-section">
+    <input id="searchInput" placeholder="Search prompts..." />
+  </div>
+
+  <ul id="promptsList" class="list"></ul>
+
+  <div class="footer">
+    <small>Manage prompts — click copy to copy to clipboard</small>
+  </div>
+</div>
+
+<!-- Edit modal -->
+<div id="editModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>Edit prompt</h2>
+    <input id="editTitle" placeholder="Title (optional)" />
+    <textarea id="editPrompt" rows="6"></textarea>
+    <div class="modal-actions">
+      <button id="saveEditBtn">Save</button>
+      <button id="cancelEditBtn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
